@@ -1,0 +1,7 @@
+# GeoIP database (user-supplied, large binary)
+geoip.dat
+geoip.bin
+
+# Build output
+monitor.exe
+*.o
