@@ -1,5 +1,4 @@
-# GeoIP database (user-supplied, large binary)
-geoip.dat
+# GeoIP generated binary
 geoip.bin
 
 # Build output
